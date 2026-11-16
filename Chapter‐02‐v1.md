@@ -1,4 +1,4 @@
-# Chapter 2 — Choose Your Tools and Set Your Budget
+# Chapter 2 - Choose Your Tools and Set Your Budget
 
 Resources for the first English edition of *AI Writes Code. You Build the Product.*
 
@@ -21,7 +21,7 @@ The numbers below match the chapter. Access dates are those recorded in the book
 
 The README describes the local example. The workflow shows its configured checks. Local substitutes do not establish cloud behavior; inspecting a workflow does not establish that a particular run passed.
 
-### [2] OpenAI — Build skills
+### [2] OpenAI - Build skills
 
 [Read the documentation](https://developers.openai.com/codex/build-skills)
 
@@ -29,7 +29,7 @@ Describes the Skills format and discovery for Codex. Other agents can differ.
 
 **Accessed:** 26 October 2026.
 
-### [3] Model Context Protocol — Tools
+### [3] Model Context Protocol - Tools
 
 [Read the specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools)
 
@@ -58,14 +58,14 @@ It described remaining state-owned keys and limits on checking certain backups. 
 
 *The Fate of the Furious* (2017), opening race scene in Havana.
 
-This is a bibliographic locator for the chapter’s film reference. No film clip, transcript or imagery is distributed here.
+This is a bibliographic locator for the chapter's film reference. No film clip, transcript or imagery is distributed here.
 
 ### [7] Author-reported tool use
 
-The chapter records the author’s November 2026 account of roughly two months of ChatGPT Plus use for the development assistant and a paid Figma subscription after difficulties with alternatives.
+The chapter records the author's November 2026 account of roughly two months of ChatGPT Plus use for the development assistant and a paid Figma subscription after difficulties with alternatives.
 
 This is reported experience, not a reconciled total-cost statement or a measured comparison of tools.
 
 ---
 
-[Previous: Chapter 1](Chapter-01-v1) · [All chapters](Home) · [Next: Chapter 3](Chapter-03-v1)
+[Previous: Chapter 1](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-01-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 3](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-03-v1)
