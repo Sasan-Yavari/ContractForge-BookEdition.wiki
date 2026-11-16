@@ -1,4 +1,4 @@
-# Chapter 1 — You Lead. AI Helps Build.
+# Chapter 1 - You Lead. AI Helps Build.
 
 Resources for the first English edition of *AI Writes Code. You Build the Product.*
 
@@ -6,7 +6,7 @@ Resources for the first English edition of *AI Writes Code. You Build the Produc
 
 ### Project instructions
 
-[Read the companion’s AGENTS.md](https://github.com/Sasan-Yavari/ContractForge-BookEdition/blob/book-example-v1/AGENTS.md)
+[Read the companion's AGENTS.md](https://github.com/Sasan-Yavari/ContractForge-BookEdition/blob/book-example-v1/AGENTS.md)
 
 - **Version:** `book-example-v1`
 - **File:** `AGENTS.md`
@@ -37,4 +37,4 @@ The public companion and project instructions linked above are available for ins
 
 ---
 
-[All chapters](Home) · [Next: Chapter 2](Chapter-02-v1)
+[All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 2](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-02-v1)
