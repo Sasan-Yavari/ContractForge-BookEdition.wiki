@@ -68,4 +68,4 @@ This is reported experience, not a reconciled total-cost statement or a measured
 
 ---
 
-[Previous: Chapter 1](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-01-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 3](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-03-v1)
+[Previous: Chapter 1](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9001%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 3](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9003%E2%80%90v1)
