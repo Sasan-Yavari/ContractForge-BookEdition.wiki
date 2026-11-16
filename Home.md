@@ -10,35 +10,35 @@ These resources support the first English edition. Links to chapters not yet cre
 
 ## Part I - Set Up Your AI Engineering Team
 
-1. [You Lead. AI Helps Build.](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-01-v1)
-2. [Choose Your Tools and Set Your Budget](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-02-v1)
-3. [Prepare Your Workspace for AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-03-v1)
+1. [You Lead. AI Helps Build.](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9001%E2%80%90v1)
+2. [Choose Your Tools and Set Your Budget](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9002%E2%80%90v1)
+3. [Prepare Your Workspace for AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9003%E2%80%90v1)
 
 ## Part II - Decide What to Build
 
-4. [Define Your Product with AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-04-v1)
-5. [Turn Your Requirements into a Clear Plan](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-05-v1)
-6. [Use AI to Design a Simple Architecture](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-06-v1)
-7. [Connect the User Journey, Data, and API](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-07-v1)
-8. [Set the Security and Privacy Rules for AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-08-v1)
+4. [Define Your Product with AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9004%E2%80%90v1)
+5. [Turn Your Requirements into a Clear Plan](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9005%E2%80%90v1)
+6. [Use AI to Design a Simple Architecture](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9006%E2%80%90v1)
+7. [Connect the User Journey, Data, and API](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9007%E2%80%90v1)
+8. [Set the Security and Privacy Rules for AI](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9008%E2%80%90v1)
 
 ## Part III - Build It and Check It
 
-9. [Give AI a Clear Task and Let It Work](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-09-v1)
-10. [Build Features That Work Beyond the Happy Path](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-10-v1)
-11. [Use AI to Test What Matters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-11-v1)
-12. [Review the Evidence Before You Merge](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-12-v1)
+9. [Give AI a Clear Task and Let It Work](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9009%E2%80%90v1)
+10. [Build Features That Work Beyond the Happy Path](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9010%E2%80%90v1)
+11. [Use AI to Test What Matters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9011%E2%80%90v1)
+12. [Review the Evidence Before You Merge](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9012%E2%80%90v1)
 
 ## Part IV - Launch with Confidence
 
-13. [Use AI to Set Up Infrastructure and Deployment](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-13-v1)
-14. [See What Your Product Does and What It Costs](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-14-v1)
-15. [Check Readiness and Release Safely](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-15-v1)
+13. [Use AI to Set Up Infrastructure and Deployment](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9013%E2%80%90v1)
+14. [See What Your Product Does and What It Costs](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9014%E2%80%90v1)
+15. [Check Readiness and Release Safely](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9015%E2%80%90v1)
 
 ## Part V - Keep It Running and Improve It
 
-16. [Use AI to Investigate Problems and Recover Safely](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-16-v1)
-17. [Improve Your Product and Know When to Stop](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-17-v1)
+16. [Use AI to Investigate Problems and Recover Safely](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9016%E2%80%90v1)
+17. [Improve Your Product and Know When to Stop](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9017%E2%80%90v1)
 
 ## Open the worked application
 
@@ -52,7 +52,7 @@ The local example uses substitutes for some cloud services. It does not establis
 
 ## Editions and evidence
 
-- Pages ending in `-v1` belong to the first English edition. Later editions will use separate pages.
+- These chapter pages belong to the first English edition. Later editions will use separate pages.
 - Version-sensitive companion code links use the `book-example-v1` tag.
 - Live teaching issues are identified separately; their discussions may change.
 - Fictional teaching examples are distinct from historical observations.
