@@ -61,4 +61,4 @@ Accessed 3 November 2026.
 
 ---
 
-[Previous: Chapter 7](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9007%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 9](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9009%E2%80%90v1)
+[Previous: Chapter 7](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-07-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 9](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-09-v1)

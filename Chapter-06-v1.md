@@ -34,4 +34,4 @@ Inspecting these files does not establish that a build was executed or that this
 
 ---
 
-[Previous: Chapter 5](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9005%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 7](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9007%E2%80%90v1)
+[Previous: Chapter 5](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-05-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 7](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-07-v1)

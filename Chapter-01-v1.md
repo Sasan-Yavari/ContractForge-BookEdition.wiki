@@ -37,4 +37,4 @@ The public companion and project instructions linked above are available for ins
 
 ---
 
-[All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 2](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9002%E2%80%90v1)
+[All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 2](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-02-v1)

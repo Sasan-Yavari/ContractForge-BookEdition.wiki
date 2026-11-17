@@ -38,4 +38,4 @@ It distinguishes that experience from an unimplemented end-to-end orchestration.
 
 ---
 
-[Previous: Chapter 8](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9008%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 10](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9010%E2%80%90v1)
+[Previous: Chapter 8](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-08-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 10](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-10-v1)

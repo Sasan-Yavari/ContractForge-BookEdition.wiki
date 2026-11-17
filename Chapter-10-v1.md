@@ -53,4 +53,4 @@ The invoice walkthrough, failure contract and diagram are fictional teaching exa
 
 ---
 
-[Previous: Chapter 9](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9009%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 11](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9011%E2%80%90v1)
+[Previous: Chapter 9](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-09-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 11](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-11-v1)

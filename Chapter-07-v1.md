@@ -51,4 +51,4 @@ The original private Figma material is not reproduced. The chapter's workflow gu
 
 ---
 
-[Previous: Chapter 6](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9006%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 8](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9008%E2%80%90v1)
+[Previous: Chapter 6](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-06-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 8](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-08-v1)

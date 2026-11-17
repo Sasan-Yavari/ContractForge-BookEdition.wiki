@@ -20,4 +20,4 @@ The records are not publicly distributed. They do not establish that a deployed 
 
 ---
 
-[Previous: Chapter 4](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9004%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 6](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9006%E2%80%90v1)
+[Previous: Chapter 4](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-04-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 6](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-06-v1)

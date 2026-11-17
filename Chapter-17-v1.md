@@ -71,4 +71,4 @@ It is not an audited bill, a model comparison or a productivity benchmark.
 
 ---
 
-[Previous: Chapter 16](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9016%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home)
+[Previous: Chapter 16](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-16-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home)

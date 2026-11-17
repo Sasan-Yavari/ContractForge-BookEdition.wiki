@@ -24,4 +24,4 @@ The record is not publicly distributed. It does not establish market demand, pro
 
 ---
 
-[Previous: Chapter 3](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9003%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 5](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9005%E2%80%90v1)
+[Previous: Chapter 3](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-03-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 5](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-05-v1)

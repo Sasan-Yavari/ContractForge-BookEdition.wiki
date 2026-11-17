@@ -66,4 +66,4 @@ The chapter's four fictional fixtures illustrate different assertions. One check
 
 ---
 
-[Previous: Chapter 10](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9010%E2%80%90v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 12](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter%E2%80%9012%E2%80%90v1)
+[Previous: Chapter 10](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-10-v1) | [All chapters](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Home) | [Next: Chapter 12](https://github.com/Sasan-Yavari/ContractForge-BookEdition/wiki/Chapter-12-v1)
